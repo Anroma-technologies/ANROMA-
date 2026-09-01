@@ -8,19 +8,7 @@ export default function Founder() {
   return (
     <section id="about" className="py-24 bg-cream md:py-32">
       <Container>
-        <div className="grid items-center grid-cols-1 gap-12 lg:grid-cols-2">
-          <Reveal>
-            <div
-              className="relative flex items-center justify-center border border-border aspect-[4/5] bg-parchment"
-              role="img"
-              aria-label={`Professional portrait of ${founder.name}`}
-            >
-              <span className="text-2xl font-semibold text-charcoal/30">
-                [PORTRAIT]
-              </span>
-            </div>
-          </Reveal>
-
+        <div className="grid items-center grid-cols-1 gap-12">
           <div>
             <SectionHeading
               label={founder.label}
